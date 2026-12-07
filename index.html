@@ -2,8 +2,17 @@
 <html lang="sq">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Peshoret (ideaspark)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peshoret</title>
+<meta name="theme-color" content="#1b2a1f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Peshoret">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
 <style>
 :root{--bg:#eef1ec;--panel:#f9faf7;--ink:#1c2a22;--mut:#66756b;--line:#cfd6cf;--honey:#b97d00;--bad:#b3261e;--ok:#2f6b3f}
 @media (prefers-color-scheme:dark){:root{--bg:#101512;--panel:#18201b;--ink:#e6ebe6;--mut:#8d9b91;--line:#2a352d;--honey:#e3a31c;--bad:#ef7b73;--ok:#7fbf8e}}
@@ -457,5 +466,6 @@ document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
 
 if (refreshTok) { refreshId().then(ok => ok ? startApp() : showLogin()); } else { showLogin(); }
 </script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
 </body>
 </html>
